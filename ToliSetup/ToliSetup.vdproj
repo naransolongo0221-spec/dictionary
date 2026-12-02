@@ -33,6 +33,12 @@
         }
         "Entry"
         {
+        "MsmKey" = "8:_FC1C0B9B131F418A848A1A290ADCEFFD"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
         "MsmKey" = "8:_FF59DC3D94F5409A8F052ED75C5384CA"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
@@ -251,7 +257,7 @@
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:toli bichig"
         "ProductCode" = "8:{56F5D00A-9857-41E1-8B31-CE4E2B04D930}"
-        "PackageCode" = "8:{E0974117-DF6C-401B-A21A-B0BF964F4547}"
+        "PackageCode" = "8:{0324A0CC-D860-4298-BB62-730B3C8967C1}"
         "UpgradeCode" = "8:{DC7A168C-747F-466B-B6A8-0EF6738C2F4C}"
         "AspNetVersion" = "8:"
         "RestartWWWService" = "11:FALSE"
@@ -820,6 +826,34 @@
             "ProjectOutputGroupRegister" = "3:1"
             "OutputConfiguration" = "8:"
             "OutputGroupCanonicalName" = "8:PublishItems"
+            "OutputProjectGuid" = "8:{2EEE1A60-CB19-4CF2-8711-4EDB4BDC6758}"
+            "ShowKeyOutput" = "11:TRUE"
+                "ExcludeFilters"
+                {
+                }
+            }
+            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_FC1C0B9B131F418A848A1A290ADCEFFD"
+            {
+            "SourcePath" = "8:..\\toli.db\\obj\\Release\\net9.0-windows\\toli.db.dll"
+            "TargetName" = "8:"
+            "Tag" = "8:"
+            "Folder" = "8:_FD7E51B0826149B5BF51B8E59BB9A102"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            "ProjectOutputGroupRegister" = "3:1"
+            "OutputConfiguration" = "8:"
+            "OutputGroupCanonicalName" = "8:Built"
             "OutputProjectGuid" = "8:{2EEE1A60-CB19-4CF2-8711-4EDB4BDC6758}"
             "ShowKeyOutput" = "11:TRUE"
                 "ExcludeFilters"
