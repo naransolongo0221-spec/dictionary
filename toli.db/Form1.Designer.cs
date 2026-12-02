@@ -52,6 +52,7 @@
             lblDbInfo = new Label();
             textBox6 = new TextBox();
             textBox7 = new TextBox();
+            button6 = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
             // 
@@ -262,11 +263,22 @@
             textBox7.TabIndex = 20;
             textBox7.Text = "Хоосон";
             // 
+            // button6
+            // 
+            button6.Location = new Point(756, 483);
+            button6.Name = "button6";
+            button6.Size = new Size(94, 29);
+            button6.TabIndex = 21;
+            button6.Text = "Тухай";
+            button6.UseVisualStyleBackColor = true;
+            button6.Click += button6_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(952, 609);
+            Controls.Add(button6);
             Controls.Add(textBox7);
             Controls.Add(textBox6);
             Controls.Add(lblDbInfo);
@@ -321,5 +333,6 @@
         private Label lblDbInfo;
         private TextBox textBox6;
         private TextBox textBox7;
+        private Button button6;
     }
 }

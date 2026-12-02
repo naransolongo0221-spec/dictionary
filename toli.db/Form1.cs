@@ -483,7 +483,7 @@ namespace toli.db
             }
         }
         // 9. HUSNEGTES UG SONGOH
-   
+
         private void dataGridView1_CellClick(
             object? sender, DataGridViewCellEventArgs e)
         {
@@ -562,7 +562,7 @@ namespace toli.db
             }
         }
         // 14. HAIRALTIIN PLACEHOLDER
-       
+
         private void textBox1_Enter(object? sender, EventArgs e)
         {
             if (textBox1.Text == "Хайх үг...")
@@ -595,5 +595,22 @@ namespace toli.db
         private void label6_Click(object? sender, EventArgs e) { }
 
         private void label7_Click(object? sender, EventArgs e) { }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            string info =
+            "Толь бичиг\n" +
+            "Хувилбар: 1.0.0.0\n\n" +
+            "Англи – Орос – Монгол толь бичиг.\n\n" +
+            "Оюутны код: IT24D002\n" +
+            "Оюутан: О.Нарансолонго\n" +
+            "Copyright © 2026";
+
+            MessageBox.Show(
+                info,
+                "Програмын тухай",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
+        }
     }
 }
